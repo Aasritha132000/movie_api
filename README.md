@@ -1,24 +1,25 @@
-# README
+# Movie API
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Features
+- Authentication (Register/Login)
+- One-to-One (Movie has_one Heroine)
+- One-to-Many (Movie has_many Reviews)
+- Many-to-Many (Movie has_many Actors through Castings)
 
-Things you may want to cover:
+## Tech Stack
+- Ruby on Rails
+- PostgreSQL
+- JWT Authentication
+- Postman for testing
 
-* Ruby version
+## API Endpoints
+POST /register
+POST /login
+GET /movies
+GET /movies/:id
+POST /movies
+POST /reviews
+POST /actors
 
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## Author
+Aasritha
